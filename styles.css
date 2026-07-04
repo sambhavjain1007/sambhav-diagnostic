@@ -216,6 +216,7 @@ section[id], [id="top"] { scroll-margin-top: calc(var(--header-h) + 16px); }
   border-top: 1px solid var(--color-border);
   background: #fff;
 }
+.mobile-menu[hidden] { display: none; }
 .mobile-menu a {
   color: var(--color-text);
   font-weight: 500;
